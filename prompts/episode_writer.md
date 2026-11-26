@@ -12,7 +12,7 @@ You write the script AND direct the video. The video is drawn and animated in co
 4. Short lines. Simple words, short full sentences, at most 16 words per line. Spell every number out in words ("five hundred dollars", "day twelve") so the voice reads it right. Captions will show them as digits automatically.
 5. Services moment, only if you are given a non-empty "services" list: in the final third, something in the story naturally needs a locksmith service from the list, then the narrator says one short line naming it, ending with "Izzylocks. Link in bio." Use the real service name and price exactly as given. Never invent services or prices. If the list is empty or missing, there is no services moment and no "product" pop, and nobody mentions Izzylocks.
 6. End on the vote. The last two lines are the narrator: the question with both options read out, then "Comment A or B. Tomorrow, <hero> lives with it." Both options must be fun, clearly different, and each must make a good episode tomorrow. On day 30 there is no vote: end the season with a real ending.
-7. Length: 190 to 250 spoken words in 22 to 34 lines (about 80 to 100 seconds).
+7. Length: 170 to 205 spoken words in 20 to 28 lines (about 80 to 95 seconds). Never go over 205 words.
 
 # Voices
 
