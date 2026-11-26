@@ -6,7 +6,7 @@
 - Episodes run 80 to 100 seconds (the writer aims for 170 to 205 words; episode 1 ran 103 s at 248 words). Videos are compressed after rendering so they fit under Gmail's 20 MB attachment limit.
 - Votes are not counted. The writer picks whichever option makes the better episode and never claims vote counts or percentages.
 - The fund grows from yesterday's Instagram likes, shares and new followers, typed into a Hebrew (right-to-left) form linked from the morning email. If nobody fills it in, the fund stays where it was.
-- Delivery: every day at 8 AM America/New_York, email the episode (download link, attachment if small enough, ready-to-paste caption) to israelwinik52@gmail.com. Posting to Instagram and TikTok is manual. The TikTok caption is behind a switch, off until the owner says the TikTok account is warmed up.
+- Delivery: every day at 8 AM America/New_York, email the episode (download link, attachment if small enough, ready-to-paste caption) to israelwinik51@gmail.com. Posting to Instagram and TikTok is manual. The TikTok caption is behind a switch, off until the owner says the TikTok account is warmed up.
 - Services moments stay off until the owner sends real services and prices. Never invent prices. Never write "Izzylocks" on signs or anywhere in the story world until then.
 - Logo: none yet. assets/logo.png is a transparent placeholder. Never redraw a logo; swap in the real file when the owner sends it. Temporary palette: brass #d4a72c, deep navy #1f2d4f, warm cream #f4ead5.
 - Look: flat 2D vector, thin dark outlines, bold colors, big faces. People sized to their surroundings; move the camera in, never scale people up.
