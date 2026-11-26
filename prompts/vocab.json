@@ -54,9 +54,19 @@
   "hallway",
   "cabin",
   "basement",
+  "lockshop",
+  "frontdoor",
   "garage"
  ],
  "props": [
+  "key",
+  "keyring",
+  "padlock",
+  "safe",
+  "keymachine",
+  "toolbox",
+  "lockbox",
+  "van",
   "grill",
   "table",
   "chair",
@@ -98,20 +108,12 @@
   "spot:<character id>"
  ],
  "repo_sounds": [
-  "ambience_horror",
   "ambience_sitcom",
-  "creepy_footsteps",
   "ding",
   "door_creak",
-  "flashlight_click",
   "heartbeat",
-  "jump_scare",
-  "lights_buzz",
-  "music_box",
-  "owl",
   "pop",
-  "thunder",
-  "whisper"
+  "thunder"
  ],
  "rig": {
   "body": [
@@ -219,7 +221,7 @@
    true,
    false
   ],
-  "logo": "true puts the Funny Hats Company logo on the shirt",
+  "logo": "true puts the Izzylocks logo on the shirt (only once a real logo is in the repo)",
   "eyeColor": "hex"
  }
 }

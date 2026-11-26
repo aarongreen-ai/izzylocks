@@ -1,7 +1,7 @@
 {
-  "name": "cartoon-renderer",
+  "name": "izzylocks-cartoon",
   "private": true,
-  "description": "Renders the Funny Hats Company daily cartoon episodes with HyperFrames.",
+  "description": "Renders the Izzylocks daily cartoon episodes with HyperFrames.",
   "dependencies": {
     "hyperframes": "0.9.99"
   }

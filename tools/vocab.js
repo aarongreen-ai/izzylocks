@@ -18,7 +18,7 @@ const v = {
     top: ['tee', 'hoodie', 'sweater', 'button', 'blazer', 'polo', 'dress', 'jersey'], topColor: 'hex', top2: 'hex (blazer shirt / jersey trim)',
     bottom: ['jeans', 'pants', 'shorts', 'skirt'], bottomColor: 'hex', shoes: ['', 'dark', 'boots', 'heels'],
     facial: ['', 'stubble', 'beard', 'fullbeard', 'mustache'], glasses: ['', 'round', 'square'], hat: ['', ...cases('hat')], hatColor: 'hex',
-    acc: ['', 'apron', 'tie', 'necklace', 'lanyard'], accColor: 'hex', earrings: [true, false], logo: 'true puts the Funny Hats Company logo on the shirt', eyeColor: 'hex',
+    acc: ['', 'apron', 'tie', 'necklace', 'lanyard'], accColor: 'hex', earrings: [true, false], logo: 'true puts the Izzylocks logo on the shirt (only once a real logo is in the repo)', eyeColor: 'hex',
   },
 };
 fs.writeFileSync(path.join(__dirname, '../prompts/vocab.json'), JSON.stringify(v, null, 1));
