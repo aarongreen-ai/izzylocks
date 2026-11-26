@@ -16,6 +16,7 @@ const sets = bible ? Object.entries(bible.sets).map(([k, v]) => [k, v.type, v.op
 for (const [name, type, opts] of sets) {
   let body = S.SETS[type](opts);
   if (type === 'street') body += `<g transform="translate(860 1640)">${S.PROPS.van({ text: 'LOCKSMITH' })}</g>`;
+  if (type === 'basement') body += `<g transform="translate(700 1440) scale(0.8)">${S.PROPS.vault({})}</g>`;
   if (type === 'garage') body += `<g transform="translate(250 1520)">${S.PROPS.safe({})}</g><g transform="translate(850 1200)">${S.PROPS.toolbox({})}</g>`;
   const cast = bible ? bible.characters.slice(0, 2).map((c) => c.params) : demo;
   body += person(cast[0], 360, 0.52, { expr: 'happy', pose: 'explain' }) + person(cast[1] || cast[0], 720, 0.52, { expr: 'thinking', pose: 'hips' });
@@ -28,8 +29,8 @@ fs.writeFileSync(path.join(out, 'props.svg'), wrap(1600, 1400, pb));
 // model sheet: each character in every expression
 if (bible) for (const c of bible.characters) {
   const ex = Object.keys(R.EXPR); let b = '<rect width="1800" height="1100" fill="#f4ead5"/>';
-  b += `<text x="40" y="70" font-family="Archivo Black" font-size="48">${S.esc(c.name)}  ·  ${S.esc(c.description || '')}</text>`;
-  ex.forEach((e, i) => { const x = 110 + (i % 7) * 250, y = 560 + Math.floor(i / 7) * 520; b += `<g transform="translate(${x} ${y}) scale(0.55)">${R.draw(c.params, { expr: e, pose: 'idle' })}</g><text x="${x}" y="${y + 40}" text-anchor="middle" font-family="Oswald" font-size="26">${e}</text>`; });
-  fs.writeFileSync(path.join(out, 'model_' + c.id + '.svg'), wrap(1800, 1150, b));
+  b += `<text x="40" y="44" font-family="Archivo Black" font-size="34">${S.esc(c.name)}  ·  ${S.esc(c.description || '')}</text>`;
+  ex.forEach((e, i) => { const x = 110 + (i % 7) * 250, y = 620 + Math.floor(i / 7) * 520; b += `<g transform="translate(${x} ${y}) scale(0.55)">${R.draw(c.params, { expr: e, pose: 'idle' })}</g><text x="${x}" y="${y + 40}" text-anchor="middle" font-family="Oswald" font-size="26">${e}</text>`; });
+  fs.writeFileSync(path.join(out, 'model_' + c.id + '.svg'), wrap(1800, 1180, b));
 }
 console.log('stills written to ' + out);

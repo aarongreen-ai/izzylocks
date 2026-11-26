@@ -63,6 +63,7 @@
   "keyring",
   "padlock",
   "safe",
+  "vault",
   "keymachine",
   "toolbox",
   "lockbox",
